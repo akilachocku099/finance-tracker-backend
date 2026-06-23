@@ -3,6 +3,7 @@ const app=express()
 const fs=require('fs')
 const path=require('path')
 const cors = require('cors');
+const { userInfo } = require('os');
 app.use(cors());              
 app.use(express.json());      
 app.get('/',(req,res)=>{
@@ -28,11 +29,24 @@ app.post('/api/createaccount', (req, res) => {
 fs.writeFileSync(filePath, JSON.stringify(users, null, 2), 'utf8');
 res.json({ message: "user added successfully!" });
 });
+app.post('/api/income', (req, res) => {
+   const filePath = path.join(__dirname, 'income.json');
+   const income = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+   const newincome = req.body;
+   income.push(newincome);
+fs.writeFileSync(filePath, JSON.stringify(income, null, 2), 'utf8');
+res.json({ message: "income added successfully!" });
+});
 app.get('/api/spendings',(req,res)=>{
     const filePath = path.join(__dirname, 'expenses.json');
    const expenses = JSON.parse(fs.readFileSync(filePath, 'utf8'));
    res.json(expenses)
 })
+app.get('/api/dashboard', (req, res) => {
+    const expenses = JSON.parse(fs.readFileSync(path.join(__dirname, 'expenses.json'), 'utf8'));
+    const income = JSON.parse(fs.readFileSync(path.join(__dirname, 'income.json'), 'utf8'));
+    res.json({ expenses, income });
+});
 app.post('/api/login',(req,res)=>{
     const filePath = path.join(__dirname, 'users.json');
    const users = JSON.parse(fs.readFileSync(filePath, 'utf8'));
@@ -47,7 +61,7 @@ app.post('/api/login',(req,res)=>{
     })
     console.log(matcheduser)
     if (matcheduser){
-        res.json({ success: true, message: "Logged in!" });
+        res.json({ success: true, message: "Logged in!", username:matcheduser.firstname , bankbalance: matcheduser.bankbalance, monthlyincome:matcheduser.monthlyincome});
     }else{
         res.json({ success: false, message: "incorrect username or password.Please try again" });
     }

@@ -1,26 +1,26 @@
 [
   {
-    "firstname": "Alagu",
-    "lastname": "Akhila",
-    "username": "caterpillar",
-    "password": "caterpillar"
+    "firstname": "Alagu muthu akhila",
+    "lastname": "Chockalingam",
+    "username": "Akhilall",
+    "password": "Laxman",
+    "monthlyincome": "50000",
+    "bankbalance": "2000"
   },
   {
-    "firstname": "Alagu",
-    "lastname": "Akhila",
-    "username": "akhila",
-    "password": "Laxman"
+    "firstname": "Laxman",
+    "lastname": "Nagappan",
+    "username": "Laxman",
+    "password": "Akhila",
+    "monthlyincome": "50000",
+    "bankbalance": "25000"
   },
   {
-    "firstname": "akhila",
-    "lastname": "chocku",
-    "username": "aaa",
-    "password": "aaa"
-  },
-  {
-    "firstname": "",
-    "lastname": "",
-    "username": "",
-    "password": ""
+    "firstname": "fake_account",
+    "lastname": "new",
+    "username": "Akhila",
+    "password": "Akhila",
+    "monthlyincome": "50000",
+    "bankbalance": "4500"
   }
 ]

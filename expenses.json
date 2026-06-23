@@ -14,5 +14,21 @@
     "date": "2026-06-23",
     "notes": "",
     "paymentMethod": "check"
+  },
+   {
+    "name": "groceries in woolies",
+    "amount": "45",
+    "category": "groceries",
+    "date": "2026-05-23",
+    "notes": "",
+    "paymentMethod": "check"
+  },
+   {
+    "name": "groceries in wollies",
+    "amount": "4",
+    "category": "entertainment",
+    "date": "2026-06-23",
+    "notes": "",
+    "paymentMethod": "check"
   }
 ]

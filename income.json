@@ -1,0 +1,34 @@
+[
+  {
+    "name": "sal",
+    "amount": "2000",
+    "category": "Payment",
+    "date": "2026-06-22",
+    "notes": "",
+    "paymentMethod": "bank-transfer"
+  },
+  {
+    "name": "Salary",
+    "amount": "3500",
+    "category": "Salary",
+    "date": "2026-06-23",
+    "notes": "",
+    "paymentMethod": "bank-transfer"
+  },
+  {
+    "name": "Salary",
+    "amount": "2000",
+    "category": "Salary",
+    "date": "2026-06-23",
+    "notes": "",
+    "paymentMethod": "cash"
+  },
+  {
+    "name": "Salary",
+    "amount": "2000",
+    "category": "Salary",
+    "date": "2026-06-23",
+    "notes": "",
+    "paymentMethod": "cash"
+  }
+]
